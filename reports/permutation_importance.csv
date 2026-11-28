@@ -1,0 +1,12 @@
+Fitur,Importance_Mean,Importance_Std
+Provinsi,0.1674,0.0188
+Bulan_Sin,0.1239,0.0158
+Kelembaban,0.0905,0.0152
+Suhu Max,0.0605,0.0144
+Bulan_Cos,0.0497,0.0106
+Suhu Min,0.045,0.0131
+Penyinaran,0.0442,0.0143
+Curah Hujan,0.0403,0.015
+Rata-rata Angin,0.0317,0.0135
+Angin Maks,0.0294,0.0117
+Suhu Harian,0.0128,0.0114
